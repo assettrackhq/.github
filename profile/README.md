@@ -2,7 +2,7 @@
 
 # Asset Track
 
-**Open-source tools for teams building on Wialon and flespi.**
+**Open-source fleet telematics: Wialon and flespi tooling, tachograph files, self-hosted fleet software.**
 
 [Website](https://theassettrack.com/) ·
 [Wialon API guide](https://theassettrack.com/wialon-api/) ·
@@ -11,16 +11,29 @@
 
 </div>
 
-We build data infrastructure for Wialon partners and GPS tracking companies. The tools below come out of that work and are free to use.
+We build data infrastructure for Wialon partners, GPS tracking companies and fleet operators. The tools below come out of that work and are free to use.
 
 ## Projects
 
+### Self-hosted platforms
+
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**Routly**](https://github.com/assettrackhq/fleet-management-platform-routly) | Fleet management and GPS vehicle tracking: live map, trips, fuel analytics, geofences, driver behaviour scoring and alerts. Takes telemetry from flespi, Traccar or any webhook. [Live demo](https://demo.routly.app) | TypeScript, Fastify, React, PostgreSQL, ClickHouse |
+| [**fleeterp**](https://github.com/assettrackhq/fleeterp) | ERP for GPS tracking companies: customers, installed trackers, SIM cards, installation jobs, invoices and subscription billing. | TypeScript, PostgreSQL |
+
+### Libraries and developer tools
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**dddparser**](https://github.com/assettrackhq/dddparser) | Parser for EU digital tachograph files (.ddd): driver cards and vehicle units, Gen1 to Gen2 v2, signature checks and the 561/2006 driving time check. Zero dependencies. [`npm i dddparser`](https://www.npmjs.com/package/dddparser) | TypeScript |
+| [**wialon-sdk**](https://github.com/assettrackhq/wialon-sdk) | Typed client for the Wialon Remote API. Zero dependencies, runs in Node.js, edge runtimes and the browser. [`npm i wialon-sdk`](https://www.npmjs.com/package/wialon-sdk) | TypeScript |
 | [**wialon-mcp**](https://github.com/assettrackhq/wialon-mcp) | MCP server and agent skill: ask questions about your Wialon fleet from Claude Code, Codex, Cursor or VS Code. Read-only. | MCP |
-| [**wialon-sdk**](https://github.com/assettrackhq/wialon-sdk) | Typed TypeScript client for the Wialon Remote API. Zero dependencies, runs in Node.js, edge runtimes and the browser. [`npm i wialon-sdk`](https://www.npmjs.com/package/wialon-sdk) | TypeScript |
-| [**fleeterp**](https://github.com/assettrackhq/fleeterp) | Self-hosted ERP for GPS tracking companies: customers, installed trackers, SIM cards, installation jobs, invoices and subscription billing. | TypeScript, PostgreSQL |
 | [**TrackBox**](https://github.com/assettrackhq/TrackBox) | GPS tracker simulator for flespi: drive virtual devices along a route and stream positions over REST, HTTP or MQTT. | Vue, Quasar |
+
+## Free tools
+
+- [**DDD file viewer**](https://theassettrack.com/tools/ddd-file-viewer/): open a tachograph driver card or vehicle unit file in the browser, see the activity and 561/2006 infringements, export to Excel or CSV. Built on dddparser; the file never leaves your device.
 
 ## Wialon API guide
 
