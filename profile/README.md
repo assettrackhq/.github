@@ -50,5 +50,3 @@ Independent, sourced notes on the Wialon Remote API, written for developers star
 ## Contributing
 
 Issues and pull requests are welcome in each repository. For integration work or questions that don't fit an issue, write to [info@theassettrack.com](mailto:info@theassettrack.com).
-
-<sub>Not affiliated with Gurtam or flespi. Wialon is a trademark of Gurtam.</sub>
