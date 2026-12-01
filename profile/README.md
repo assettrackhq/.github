@@ -19,7 +19,8 @@ We build data infrastructure for Wialon partners, GPS tracking companies and fle
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Routly**](https://github.com/assettrackhq/fleet-management-platform-routly) | Fleet management and GPS vehicle tracking: live map, trips, fuel analytics, geofences, driver behaviour scoring and alerts. Takes telemetry from flespi, Traccar or any webhook. [Live demo](https://demo.routly.app) | TypeScript, Fastify, React, PostgreSQL, ClickHouse |
+| [**Routly**](https://github.com/assettrackhq/routly) | Fleet management and GPS vehicle tracking: live map, trips, fuel analytics, geofences, driver behaviour scoring and alerts. Takes telemetry from flespi, Traccar or any webhook. [Live demo](https://demo.routly.app) | TypeScript, Fastify, React, PostgreSQL, ClickHouse |
+| [**fleet-telematics-engine**](https://github.com/assettrackhq/fleet-telematics-engine) | Headless telematics backend: GPS positions in; trips, idle, speeding, harsh driving, fuel refuels and drains, geofence visits and driver scores out, over REST, webhooks and a live event stream. Runs as one Docker image or embeds as a library; Routly runs on it. Typed client: `fleet-telematics-sdk`. | TypeScript, Fastify, PostgreSQL, ClickHouse |
 | [**fleeterp**](https://github.com/assettrackhq/fleeterp) | ERP for GPS tracking companies: customers, installed trackers, SIM cards, installation jobs, invoices and subscription billing. | TypeScript, PostgreSQL |
 
 ### Libraries and developer tools
@@ -28,6 +29,7 @@ We build data infrastructure for Wialon partners, GPS tracking companies and fle
 | --- | --- | --- |
 | [**dddparser**](https://github.com/assettrackhq/dddparser) | Parser for EU digital tachograph files (.ddd): driver cards and vehicle units, Gen1 to Gen2 v2, signature checks and the 561/2006 driving time check. Zero dependencies. [`npm i dddparser`](https://www.npmjs.com/package/dddparser) | TypeScript |
 | [**jt808**](https://github.com/assettrackhq/jt808) | JT/T 808, JT/T 1078 and T/JSATL12 in Go: the Chinese vehicle-terminal protocol, its dashcam video extensions and the active-safety alarms of AI dashcams, with a TCP server. No dependencies. [`go get github.com/assettrackhq/jt808`](https://pkg.go.dev/github.com/assettrackhq/jt808) | Go |
+| [**n9m**](https://github.com/assettrackhq/n9m) | N9M, the undocumented protocol of Streamax MDVRs and dashcams, in Go: JSON over TCP, events, telemetry and H.264 media, plus the protocol write-up it was built from. [`go get github.com/assettrackhq/n9m`](https://pkg.go.dev/github.com/assettrackhq/n9m) | Go |
 | [**wialon-sdk**](https://github.com/assettrackhq/wialon-sdk) | Typed client for the Wialon Remote API. Zero dependencies, runs in Node.js, edge runtimes and the browser. [`npm i wialon-sdk`](https://www.npmjs.com/package/wialon-sdk) | TypeScript |
 | [**wialon-mcp**](https://github.com/assettrackhq/wialon-mcp) | MCP server and agent skill: ask questions about your Wialon fleet from Claude Code, Codex, Cursor or VS Code. Read-only. | MCP |
 
