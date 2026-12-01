@@ -2,7 +2,7 @@
 
 # Asset Track
 
-**Open-source fleet telematics: Wialon and flespi tooling, tachograph files, self-hosted fleet software.**
+**Open-source fleet telematics: Wialon and flespi tooling, tachograph files, dashcam protocols, self-hosted fleet software.**
 
 [Website](https://theassettrack.com/) ·
 [Wialon API guide](https://theassettrack.com/wialon-api/) ·
@@ -27,9 +27,9 @@ We build data infrastructure for Wialon partners, GPS tracking companies and fle
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**dddparser**](https://github.com/assettrackhq/dddparser) | Parser for EU digital tachograph files (.ddd): driver cards and vehicle units, Gen1 to Gen2 v2, signature checks and the 561/2006 driving time check. Zero dependencies. [`npm i dddparser`](https://www.npmjs.com/package/dddparser) | TypeScript |
+| [**jt808**](https://github.com/assettrackhq/jt808) | JT/T 808, JT/T 1078 and T/JSATL12 in Go: the Chinese vehicle-terminal protocol, its dashcam video extensions and the active-safety alarms of AI dashcams, with a TCP server. No dependencies. [`go get github.com/assettrackhq/jt808`](https://pkg.go.dev/github.com/assettrackhq/jt808) | Go |
 | [**wialon-sdk**](https://github.com/assettrackhq/wialon-sdk) | Typed client for the Wialon Remote API. Zero dependencies, runs in Node.js, edge runtimes and the browser. [`npm i wialon-sdk`](https://www.npmjs.com/package/wialon-sdk) | TypeScript |
 | [**wialon-mcp**](https://github.com/assettrackhq/wialon-mcp) | MCP server and agent skill: ask questions about your Wialon fleet from Claude Code, Codex, Cursor or VS Code. Read-only. | MCP |
-| [**TrackBox**](https://github.com/assettrackhq/TrackBox) | GPS tracker simulator for flespi: drive virtual devices along a route and stream positions over REST, HTTP or MQTT. | Vue, Quasar |
 
 ## Free tools
 
